@@ -1,0 +1,23 @@
+# Daten — niemals auf GitHub
+*.parquet
+*.csv
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# LaTeX temporär
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latex
+*.synctex.gz
+
+# System
+.DS_Store
+Untitled.ipynb
